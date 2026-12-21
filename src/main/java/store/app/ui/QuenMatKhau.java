@@ -48,7 +48,6 @@ public class QuenMatKhau extends javax.swing.JFrame {
     
     public void clearForm(){
         txtRecode.setText("");
-        txtPass.setText("");
         txtRepass.setText("");
     }
 
@@ -541,8 +540,8 @@ public class QuenMatKhau extends javax.swing.JFrame {
     // End of variables declaration//GEN-END:variables
 
     public void sendMail(){
-        final String username = "nguyenvietthanh432004@gmail.com";
-        final String password = "ollh bikf wujh covv";
+        final String username = store.app.utils.DbConfig.MAIL_USERNAME;
+        final String password = store.app.utils.DbConfig.MAIL_PASSWORD;
 
         Properties prop = new Properties();
         prop.put("mail.smtp.host", "smtp.gmail.com");
@@ -561,7 +560,7 @@ public class QuenMatKhau extends javax.swing.JFrame {
         try {
 
             Message message = new MimeMessage(session);
-            message.setFrom(new InternetAddress("nguyenvietthanh432004@gmail.com"));
+            message.setFrom(new InternetAddress(username));
             message.setRecipients(
                     Message.RecipientType.TO,
                     InternetAddress.parse(txtEmail.getText())

@@ -63,12 +63,10 @@ public class Login_Dialog extends javax.swing.JDialog {
         jLabel2.setFont(new java.awt.Font("Tahoma", 0, 12)); // NOI18N
         jLabel2.setText("Tên đăng nhập :");
 
-        txtUsername.setText("NV001");
 
         jLabel3.setFont(new java.awt.Font("Tahoma", 0, 12)); // NOI18N
         jLabel3.setText("Mật khẩu :");
 
-        txtPassword.setText("123");
 
         btnLogin.setBackground(new java.awt.Color(51, 51, 255));
         btnLogin.setFont(new java.awt.Font("Bahnschrift", 0, 13)); // NOI18N

@@ -12,9 +12,9 @@ import java.sql.*;
  */
 public class XJDBC {
     private static String driver = "com.microsoft.sqlserver.jdbc.SQLServerDriver";
-    private static String dburl ="jdbc:sqlserver://THANH:1433;databaseName=QuanLyBanHang";
-    private static String username="sa";
-    private static String password="2004";
+    private static String dburl = DbConfig.URL;
+    private static String username = DbConfig.USERNAME;
+    private static String password = DbConfig.PASSWORD;
     public static store.app.utils.clsConnectDB connection = new  store.app.utils.clsConnectDB ();   
     /*
     * Nạp driver
@@ -99,7 +99,7 @@ public class XJDBC {
         try {
             ResultSet rs = XJDBC.query(sql, args);
             if (rs.next()){
-                return rs.getObject(0);
+                return rs.getObject(1);
             }
             rs.getStatement().getConnection().close();
             return null;

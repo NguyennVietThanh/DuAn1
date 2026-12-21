@@ -205,16 +205,16 @@ Create Table HoaDonChiTiet(
 );
 
 /*Insert dữ liệu vào bảng khách hàng */
-insert into KhachHang values ([dbo].[AUTO_MaKH](),N'Nguyễn Văn Bình',N'Tam Kỳ - Quảng Nam','0372648176','binhnv01@gmail.com',1);
-insert into KhachHang values ([dbo].[AUTO_MaKH](),N'Bùi Thị Huyền',N'Tam Kỳ - Quảng Nam','0379177746','huyenhuyen@gmail.com',1);
-insert into KhachHang values ([dbo].[AUTO_MaKH](),N'Nguyễn Văn Tuấn Thành',N'Đà Nẵng','0135671600','thanhnvt23@gmail.com',0);
-insert into KhachHang values ([dbo].[AUTO_MaKH](),N'Huỳnh Thị Thu Huyền',N'Đà Nẵng','0371184009','thuhuyenhh@gmail.com',0);
-insert into KhachHang values ([dbo].[AUTO_MaKH](),N'Bùi Văn Thịnh',N'Quảng Nam','0905120023','thinhbv9182@gmail.com',0);
-insert into KhachHang values ([dbo].[AUTO_MaKH](),N'Trương Minh Hoàng',N'Quảng Nam','0903228094','hoangtruong2424@gmail.com',0);
-insert into KhachHang values ([dbo].[AUTO_MaKH](),N'Nguyễn Thanh Hưng',N'Đà Nẵng','0351120046','nguyenhung231@gmail.com',1);
-insert into KhachHang values ([dbo].[AUTO_MaKH](),N'Hồ Anh Quân',N'Quảng Nam','0391103758','anhquanho23@gmail.com',0);
-insert into KhachHang values ([dbo].[AUTO_MaKH](),N'Đinh Quý',N'Quảng Nam','0123470094','quydinh012@gmail.com',0);
-insert into KhachHang values ([dbo].[AUTO_MaKH](),N'Trần Văn Tâm',N'Quảng Nam','0350148257','tranvantam27398@gmail.com',0);
+insert into KhachHang values ([dbo].[AUTO_MaKH](),N'Nguyễn Văn Bình',N'Tam Kỳ - Quảng Nam','0900000001','user1@example.com',1);
+insert into KhachHang values ([dbo].[AUTO_MaKH](),N'Bùi Thị Huyền',N'Tam Kỳ - Quảng Nam','0900000002','user2@example.com',1);
+insert into KhachHang values ([dbo].[AUTO_MaKH](),N'Nguyễn Văn Tuấn Thành',N'Đà Nẵng','0900000003','user3@example.com',0);
+insert into KhachHang values ([dbo].[AUTO_MaKH](),N'Huỳnh Thị Thu Huyền',N'Đà Nẵng','0900000004','user4@example.com',0);
+insert into KhachHang values ([dbo].[AUTO_MaKH](),N'Bùi Văn Thịnh',N'Quảng Nam','0900000005','user5@example.com',0);
+insert into KhachHang values ([dbo].[AUTO_MaKH](),N'Trương Minh Hoàng',N'Quảng Nam','0900000006','user6@example.com',0);
+insert into KhachHang values ([dbo].[AUTO_MaKH](),N'Nguyễn Thanh Hưng',N'Đà Nẵng','0900000007','user7@example.com',1);
+insert into KhachHang values ([dbo].[AUTO_MaKH](),N'Hồ Anh Quân',N'Quảng Nam','0900000008','user8@example.com',0);
+insert into KhachHang values ([dbo].[AUTO_MaKH](),N'Đinh Quý',N'Quảng Nam','0900000009','user9@example.com',0);
+insert into KhachHang values ([dbo].[AUTO_MaKH](),N'Trần Văn Tâm',N'Quảng Nam','0900000010','user10@example.com',0);
 
 
 /*Insert dữ liệu vào bảng danh mục sản phẩm*/
@@ -245,9 +245,9 @@ insert into SanPham values ([dbo].[AUTO_MaSP](),N'T-Shirt Nike x Bape',200,250,'
 
 
 /*Insert dữ liệu vào bảng nhân viên */
-insert into NhanVien values ([dbo].[AUTO_MaNV](),N'Nguyễn Việt Thành',1,N'Bình Định','0372795594','20020421','123',1);
-insert into NhanVien values ([dbo].[AUTO_MaNV](),N'Nguyễn Tấn Phát',1,N'Quảng Nam','0378492759','20000504','123',0);
-insert into NhanVien values ([dbo].[AUTO_MaNV](),N'Trần Duy Linh',0,N'Đà Nẵng','0358250091','19991205','123',0);
+insert into NhanVien values ([dbo].[AUTO_MaNV](),N'Nguyễn Việt Thành',1,N'Bình Định','0900000011','20020421','123',1);
+insert into NhanVien values ([dbo].[AUTO_MaNV](),N'Nguyễn Tấn Phát',1,N'Quảng Nam','0900000012','20000504','123',0);
+insert into NhanVien values ([dbo].[AUTO_MaNV](),N'Trần Duy Linh',0,N'Đà Nẵng','0900000013','19991205','123',0);
 
 /*Insert dữ liệu vào bảng hóa đơn */
 insert into HoaDon values ([dbo].[AUTO_MaHD](),'NV002','20210113','KH001');
