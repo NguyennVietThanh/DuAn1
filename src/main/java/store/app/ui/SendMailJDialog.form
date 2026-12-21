@@ -110,12 +110,10 @@
         </Component>
         <Component class="javax.swing.JTextField" name="txtUser">
           <Properties>
-            <Property name="text" type="java.lang.String" value="vietthanh432004@gmail.com"/>
           </Properties>
         </Component>
         <Component class="javax.swing.JPasswordField" name="txtPass">
           <Properties>
-            <Property name="text" type="java.lang.String" value="ijescsuwyyqjfshy"/>
           </Properties>
         </Component>
       </SubComponents>
@@ -221,7 +219,6 @@
         </Component>
         <Component class="javax.swing.JTextField" name="txtTo">
           <Properties>
-            <Property name="text" type="java.lang.String" value="&quot;thanhnguyen04032004.@gmail.com&quot;"/>
           </Properties>
         </Component>
         <Component class="javax.swing.JTextField" name="txtSubject">
@@ -270,7 +267,6 @@
         </Component>
         <Component class="javax.swing.JTextField" name="txtCC">
           <Properties>
-            <Property name="text" type="java.lang.String" value="thanhnvps36545@fpt.edu.vn, nguyenvietthanh432004@gmail.com"/>
           </Properties>
         </Component>
       </SubComponents>

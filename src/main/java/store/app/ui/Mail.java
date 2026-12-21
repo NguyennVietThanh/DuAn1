@@ -71,9 +71,7 @@ public class Mail extends javax.swing.JFrame {
 
         jLabel3.setText("Password: ");
 
-        txtUser.setText("vietthanh432004@gmail.com");
 
-        txtPass.setText("ijescsuwyyqjfshy");
 
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
         jPanel1.setLayout(jPanel1Layout);
@@ -112,7 +110,6 @@ public class Mail extends javax.swing.JFrame {
 
         jLabel6.setText("Message: ");
 
-        txtTo.setText("\"thanhnguyen04032004.@gmail.com\"");
 
         txtSubject.setText("test");
 
@@ -137,7 +134,6 @@ public class Mail extends javax.swing.JFrame {
 
         jLabel7.setText("CC :");
 
-        txtCC.setText("thanhnvps36545@fpt.edu.vn, nguyenvietthanh432004@gmail.com");
 
         btnClose.setText("CLose");
         btnClose.addActionListener(new java.awt.event.ActionListener() {
@@ -245,8 +241,6 @@ public class Mail extends javax.swing.JFrame {
 
     private void btnSendActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnSendActionPerformed
         //        ArrayList<String> list = new ArrayList<>();
-        //        list.add("thanhnvps36545@fpt.edu.vn");
-        //        list.add("nguyenvietthanh432004@gmail.com");
         //        for (int i = 0; i < list.size(); i++) {
             try {
                 Properties p = new Properties();

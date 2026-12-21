@@ -17,14 +17,12 @@ import java.sql.Statement;
  * @author Windows 10 Version 2
  */
 public class clsConnectDB {
-    String connectionString = "jdbc:sqlserver://THANH:1433;" 
-            + "databaseName=QuanLyBanHang;user=sa;password=2004;";
     Connection conn;
     public clsConnectDB(){
        
         try {
             Class.forName("com.microsoft.sqlserver.jdbc.SQLServerDriver");
-            conn = DriverManager.getConnection(connectionString);
+            conn = DriverManager.getConnection(DbConfig.URL, DbConfig.USERNAME, DbConfig.PASSWORD);
             
         } catch (ClassNotFoundException ex) {
             System.out.println(ex.toString());
